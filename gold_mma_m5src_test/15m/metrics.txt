@@ -1,0 +1,13 @@
+expectancy=3.0149253305055828
+final_equity=10060.29850661011
+gross_loss=200.79180974667204
+gross_profit=261.0903163567838
+losses=12.0
+max_drawdown_pct=-0.996732251330192
+profit_factor=1.300303616398433
+sharpe_ratio=3.9286793428363653
+total_pnl=60.29850661011166
+total_return_pct=0.6029850661011005
+total_trades=20.0
+win_rate=0.4
+wins=8.0
